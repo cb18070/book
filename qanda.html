@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>문의하기 | 책빛살롱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">📚 책빛살롱</a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <div class="nav-group">
+          <a href="make.html">전자책 만드는 방법</a>
+          <div class="dropdown">
+            <a href="guide.html">초보자 가이드</a>
+            <a href="tools.html">제작 도구 추천</a>
+            <a href="feedback.html">1대1 피드백 신청</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <a href="sales.html">전자책 판매</a>
+          <div class="dropdown">
+            <a href="category-finance.html">재테크</a>
+            <a href="category-side.html">부업</a>
+            <a href="category-it.html">IT/코딩</a>
+            <a href="category-design.html">디자인</a>
+          </div>
+        </div>
+        <a href="qanda.html">문의하기</a>
+        <button class="nav-button" type="button" data-open-ready>회원가입</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-shell page-hero">
+      <span class="kicker">qanda.md</span>
+      <h1>문의하기</h1>
+      <p class="lead">개인정보를 받지 않기 위해 이름 대신 닉네임만 입력합니다. 문의 내용에 따라 자동 답변이 먼저 표시됩니다.</p>
+    </section>
+    
+    <section class="page-shell detail-grid">
+      <div class="glass-card detail-copy" style="border-left: 3px solid var(--primary); padding-left: 24px;">
+        <h2>자동 답변 기준</h2>
+        <ul class="step-list">
+          <li>
+            <span>수업 문의</span>
+            <p>온라인으로 준비 중이라고 안내합니다.</p>
+          </li>
+          <li>
+            <span>판매/회원가입</span>
+            <p>아직 준비중입니다. 죄송합니다.</p>
+          </li>
+          <li>
+            <span>그 외 문의</span>
+            <p>죄송합니다. 곧 답변드리겠습니다.</p>
+          </li>
+        </ul>
+      </div>
+      
+      <form class="glass-card form-panel" id="qandaForm">
+        <label for="nickname">닉네임</label>
+        <input id="nickname" type="text" placeholder="예: 전자책초보" required />
+        <label for="question">문의 내용</label>
+        <textarea id="question" placeholder="문의하실 내용을 적어주세요." required></textarea>
+        <button class="primary-link as-button" type="submit">문의 등록</button>
+        <output id="answerResult" class="result-box" aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <strong>책빛살롱</strong>
+      <span>전자책 제작을 처음 시작하는 사람을 위한 실전형 가이드</span>
+    </div>
+  </footer>
+
+  <dialog id="readyDialog" class="ready-dialog">
+    <div>
+      <h2>준비중입니다</h2>
+      <p>죄송합니다. 현재 회원가입 기능은 개인정보 보호를 위해 비활성화되어 있습니다.</p>
+      <button class="primary-link as-button" type="button" data-close-ready>확인</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

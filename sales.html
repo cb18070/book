@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>전자책 판매 | 책빛살롱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">📚 책빛살롱</a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <div class="nav-group">
+          <a href="make.html">전자책 만드는 방법</a>
+          <div class="dropdown">
+            <a href="guide.html">초보자 가이드</a>
+            <a href="tools.html">제작 도구 추천</a>
+            <a href="feedback.html">1대1 피드백 신청</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <a href="sales.html">전자책 판매</a>
+          <div class="dropdown">
+            <a href="category-finance.html">재테크</a>
+            <a href="category-side.html">부업</a>
+            <a href="category-it.html">IT/코딩</a>
+            <a href="category-design.html">디자인</a>
+          </div>
+        </div>
+        <a href="qanda.html">문의하기</a>
+        <button class="nav-button" type="button" data-open-ready>회원가입</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-shell page-hero">
+      <span class="kicker">Sales</span>
+      <h1>전자책 판매</h1>
+      <p class="lead">구매창은 만들지 않았습니다. 분야별 전자책 방향을 확인하고, 준비된 카테고리 페이지로 이동하는 구조입니다.</p>
+    </section>
+
+    <section class="page-shell sales-grid">
+      <article class="glass-card category-card">
+        <strong>재테크</strong>
+        <p>돈 관리, 예산, 투자 입문처럼 초보자가 바로 적용할 수 있는 주제입니다.</p>
+        <a class="pill-link" href="category-finance.html">상세페이지 보기</a>
+      </article>
+      <article class="glass-card category-card">
+        <strong>부업</strong>
+        <p>온라인 수익화, 콘텐츠 판매, 업무 자동화처럼 실행 중심 주제입니다.</p>
+        <a class="pill-link" href="category-side.html">상세페이지 보기</a>
+      </article>
+      <article class="glass-card category-card">
+        <strong>IT/코딩</strong>
+        <p>노코드, 자동화, 코딩 입문 등 실무형 전자책에 적합합니다.</p>
+        <a class="pill-link" href="category-it.html">상세페이지 보기</a>
+      </article>
+      <article class="glass-card category-card">
+        <strong>디자인</strong>
+        <p>캔바, 상세페이지, PDF 내지 디자인처럼 결과물이 보이는 주제입니다.</p>
+        <a class="pill-link" href="category-design.html">상세페이지 보기</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <strong>책빛살롱</strong>
+      <span>전자책 제작을 처음 시작하는 사람을 위한 실전형 가이드</span>
+    </div>
+  </footer>
+
+  <dialog id="readyDialog" class="ready-dialog">
+    <div>
+      <h2>준비중입니다</h2>
+      <p>죄송합니다. 현재 회원가입 기능은 개인정보 보호를 위해 비활성화되어 있습니다.</p>
+      <button class="primary-link as-button" type="button" data-close-ready>확인</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
